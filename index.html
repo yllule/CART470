@@ -1,22 +1,113 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0>
 
-  <title>Website!</title>
+  <title>Website!</title> -->
 
   <!-- CSS stylesheet(s) -->
-  <link rel="stylesheet" type="text/css" href="css/style.css" />
+  <!-- <link rel="stylesheet" type="text/css" href="css/style.css" /> -->
 
   <!-- My script(s) -->
-  <script src="js/script.js"></script>
+  <!-- <script src="js/script.js"></script>
 </head>
 
-<body>
+<body> -->
   <!-- HTML would go here if needed. -->
-   hello world
+   <!-- hello world
 </body>
 
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Puzzle Gate</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+#gate {
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    margin-left: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#content {
+    display: none;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+</head>
+<body>
+
+<div id="gate">
+    <h2>Enter the password to continue</h2>
+    <input id="pw" type="password" placeholder="Password">
+    <button onclick="unlock()">Unlock</button>
+    <p id="msg" style="color: red; margin-top:10px;"></p>
+</div>
+
+<div id="content">
+    <h1>You solved it!</h1>
+    <p>Hidden content bla bla bla</p>
+    <!-- Put your real content here! -->
+</div>
+
+<script>
+function unlock() {
+    const userPW = document.getElementById("pw").value;
+
+    // CHANGE THIS TO YOUR SECRET WORD
+    const correctPW = "force_feeding";
+
+    if (userPW === correctPW) {
+        document.getElementById("gate").style.display = "none";
+        const content = document.getElementById("content");
+        content.style.display = "block";
+        content.classList.add("fade-in");
+    } else {
+        document.getElementById("msg").textContent = "Incorrect password.";
+    }
+}
+</script>
+
+</body>
 </html>
