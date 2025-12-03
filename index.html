@@ -1,27 +1,4 @@
 <!-- <!DOCTYPE html>
-<html>
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0>
-
-  <title>Website!</title> -->
-
-  <!-- CSS stylesheet(s) -->
-  <!-- <link rel="stylesheet" type="text/css" href="css/style.css" /> -->
-
-  <!-- My script(s) -->
-  <!-- <script src="js/script.js"></script>
-</head>
-
-<body> -->
-  <!-- HTML would go here if needed. -->
-   <!-- hello world
-</body>
-
-</html> -->
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -88,14 +65,12 @@ button {
 <div id="content">
     <h1>You solved it!</h1>
     <p>Hidden content bla bla bla</p>
-    <!-- Put your real content here! -->
 </div>
 
 <script>
 function unlock() {
     const userPW = document.getElementById("pw").value;
 
-    // CHANGE THIS TO YOUR SECRET WORD
     const correctPW = "force_feeding";
 
     if (userPW === correctPW) {
@@ -110,4 +85,79 @@ function unlock() {
 </script>
 
 </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" width=3300px, initial-scale=1.0, maximum-scale=1.0, user-scalable=0>
+
+  <title>Fragmented memories</title>
+
+  <!-- CSS stylesheet(s) -->
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+
+  <!-- My script(s) -->
+  <script src="js/script.js"></script>
+</head>
+
+<body>
+<header>FRAGMENTED MEMORIES</header>
+<div id="subtitle">Click on an item to access a memory</div>
+
+
+<div class="gallery">
+<div class="item" onclick="openMemory('marbles')">
+<img src="assets/marbles.png" alt="Marbles" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('steak')">
+<img src="assets/steak.png" alt="Steak" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('winnie')">
+<img src="assets/winnie.png" alt="Winnie" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('plushies')">
+<img src="assets/plushies.png" alt="Plushies" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('me')">
+<img src="assets/me.png" alt="Me!" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('floopsy')">
+<img src="assets/floopsy.png" alt="Floopsy" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('mp3')">
+<img src="assets/mp3.png" alt="MP3 Player" />
+<div class="overlay"></div>
+</div>
+
+
+<div class="item" onclick="openMemory('journal')">
+<img src="assets/journal.png" alt="Journal" />
+<div class="overlay"></div>
+</div>
+</div>
+
+
+<footer>The key to unlocking the memories lies within your hands</footer>
+
 </html>
